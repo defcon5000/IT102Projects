@@ -1,0 +1,57 @@
+.crimson {
+    color: crimson;
+}
+
+.green-team {
+    color: green;
+}
+
+.maize {
+    color: #ffcb05;
+}
+
+.red-team {
+    color: red;
+}
+
+.blue-team {
+    color: blue;
+}
+
+.purple-team {
+    color: purple;
+}
+
+.burnt-orange {    
+    color: #bf5700;
+ }
+
+#yesButton {    
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+ }
+
+#noButton {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#falseyesButton {    
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: not-allowed;
+ }
