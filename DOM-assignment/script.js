@@ -28,27 +28,34 @@ submitButton.addEventListener("click", function(event) {
 
     let confirmationBox = document.createElement("div");
     let confirmationText = document.createElement("p");
+    confirmationText.className = "confirmation-text";
     confirmationText.textContent = "Is this information correct?";
 
     let yesButton = document.createElement("button");
     yesButton.type = "button";
     yesButton.textContent = "yes";
+    yesButton.className = "confirmation-button";
 
     let noButton = document.createElement("button");
     noButton.type = "button";
     noButton.textContent = "no";
+    noButton.className = "confirmation-button";
 
     confirmationBox.append(confirmationText, yesButton, noButton);
     outputDiv.appendChild(confirmationBox);
 
     yesButton.addEventListener("click", function() {
         let thankYouBox = document.createElement("div");
+        thankYouBox.className = "thank-you-box";
         thankYouBox.textContent = "Thank you for registering. Check your email for more information.";
         outputDiv.replaceChildren(thankYouBox);
     });
 
     noButton.addEventListener("click", function() {
-        outputDiv.textContent = "Please resubmit your information.";
+        let resubmitBox = document.createElement("div");
+        resubmitBox.className = "resubmit-box";
+        resubmitBox.textContent = "Please resubmit your information.";
+        outputDiv.replaceChildren(resubmitBox);
         first.value = "";
         last.value = "";
         major.value = "";

@@ -22,3 +22,43 @@
     margin-bottom: 20px;
  }
 
+ .confirmation-button {
+    background-color: lightblue;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    margin: 5px;
+    cursor: pointer;
+ }
+
+ .confirmation-text {
+    font-size: 18px;
+    font-weight: bold;
+    color: navy;
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+ }
+
+ .thank-you-box {
+    border: 2px solid #ccc;
+    display: inline-block;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+ }
+
+ .resubmit-box {
+    border: 2px solid #ccc;
+    display: inline-block;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+ }
